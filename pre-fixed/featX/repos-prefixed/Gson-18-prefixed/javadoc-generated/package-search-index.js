@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.google.gson"},{"l":"com.google.gson.annotations"},{"l":"com.google.gson.internal"},{"l":"com.google.gson.internal.bind"},{"l":"com.google.gson.internal.bind.util"},{"l":"com.google.gson.reflect"},{"l":"com.google.gson.stream"}];updateSearchResults();
